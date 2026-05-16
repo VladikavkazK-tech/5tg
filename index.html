@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Виселица — Выбор темы</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Блок выбора темы -->
+    <div class="theme-selector">
+        <h2>Выберите тему:</h2>
+        <div class="theme-buttons">
+            <button class="theme-btn" data-theme="all">Все слова</button>
+            <button class="theme-btn" data-theme="easy">Лёгкие слова</button>
+            <button class="theme-btn" data-theme="medium">Средний уровень</button>
+            <button class="theme-btn" data-theme="hard">Сложные слова</button>
+            <button class="theme-btn" data-theme="animals">Животные</button>
+            <button class="theme-btn" data-theme="professions">Профессии</button>
+            <button class="theme-btn" data-theme="food">Еда и напитки</button>
+            <button class="theme-btn" data-theme="nature">Природа</button>
+            <button class="theme-btn" data-theme="tech">Техника и гаджеты</button>
+            <button class="theme-btn" data-theme="fantasy">Фэнтези и сказки</button>
+        </div>
+    </div>
+
+    <div class="game-container" id="gameContainer">
+        <h1>Виселица</h1>
+
+        <div class="hangman-image" id="hangmanImage">
+            <!-- Здесь будет отображаться изображение виселицы -->
+        </div>
+
+        <div class="word-display" id="wordDisplay">
+            <!-- Здесь отобразится слово -->
+        </div>
+
+        <div class="keyboard" id="keyboard">
+            <!-- Клавиатура будет сгенерирована JS -->
+        </div>
+
+        <div class="message" id="message"></div>
+
+        <button class="restart-btn" onclick="startGame()">Новая игра</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

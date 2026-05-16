@@ -1,0 +1,184 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+.game-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.hangman-image {
+    margin: 20px 0;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.word-display {
+    font-size: 2em;
+    margin: 20px 0;
+    letter-spacing: 10px;
+}
+
+.keyboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin: 20px 0;
+}
+
+.key {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.key:hover {
+    background-color: #e0e0e0;
+}
+
+.key.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.message {
+    font-size: 1.2em;
+    margin: 20px 0;
+    min-height: 24px;
+}
+
+.restart-btn {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+/* Стили для SVG-виселицы */
+.hangman-image svg {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+/* Улучшение отображения клавиатуры */
+.keyboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 20px 0;
+    max-width: 500px;
+}
+
+.key {
+    padding: 12px 18px;
+    border: 2px solid #4CAF50;
+    border-radius: 6px;
+    cursor: pointer;
+    user-select: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    min-width: 40px;
+}
+
+.key:hover:not(.disabled) {
+    background-color: #4CAF50;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.key.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    border-color: #ccc;
+    background-color: #f0f0f0;
+}
+
+/* Стили для сообщения */
+.message {
+    font-size: 1.4em;
+    margin: 20px 0;
+    min-height: 30px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+/* Кнопка перезапуска */
+.restart-btn {
+    padding: 12px 24px;
+    font-size: 1.1em;
+    background-color: #008CBA;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.restart-btn:hover {
+    background-color: #005f73;
+}
+
+/* Стили для блока выбора темы */
+.theme-selector {
+    text-align: center;
+    margin: 20px auto;
+    padding: 15px;
+    max-width: 600px;
+}
+
+.theme-selector h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.theme-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.theme-btn {
+    padding: 10px 15px;
+    border: 2px solid #008CBA;
+    background-color: white;
+    color: #008CBA;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9em;
+}
+
+.theme-btn:hover {
+    background-color: #008CBA;
+    color: white;
+}
+
+.theme-btn.active {
+    background-color: #008CBA;
+    color: white;
+    border-color: #005f73;
+    transform: translateY(-2px);
+}
+
+/* Скрываем игровой контейнер до выбора темы */
+#gameContainer {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+#gameContainer.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
